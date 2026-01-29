@@ -6,7 +6,7 @@
 #define RX_PIN_1 4 // RX pin connected to TX of Ultrasonic sensor
 #define TX_PIN_1 5 // TX pin connected to RX of Ultrasonic sensor
 #define TB_PIN_1 14 // Sensor power switch transistor control pin
-HardwareSerial ultrasonicSerial(1);
+HardwareSerial ultrasonicSerial(0);
 
 unsigned long ultrasonicPreviousMillis = 0;
 const unsigned long ultrasonicInterval = 1 * 5 * 1000; // 1/2 minutes in milliseconds

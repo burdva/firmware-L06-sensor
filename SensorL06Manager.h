@@ -32,6 +32,9 @@ bool simModuleReady = 0;
 bool createDeviceOnStart = 0;
 
 void L06Setup() {
+    // ultrasonicSerial.end();
+    // ultrasonicSerial.begin(9600, SERIAL_8N1, 4, 5);
+    // delay(200);
     Serial.println(F("********************************* LO6 SERIAL SETUP START ***************************************"));
     // applicationReady = true;
     #if defined(ESP32)
@@ -42,6 +45,7 @@ void L06Setup() {
     while(!ultrasonicSerial) {
       ; // wait for module for connect.
     }
+
     Serial.println(F("********************************* LO6 SERIAL SETUP END.  ***************************************"));
 }
 
